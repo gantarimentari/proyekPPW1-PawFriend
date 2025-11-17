@@ -1,0 +1,208 @@
+/* Checkout Page Styles */
+body {
+    background: linear-gradient(135deg, #fdf8e2 10%, #f5e6d3 100%);
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    
+}
+
+.order-section {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.section-title {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.product-item, .service-item {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.product-image, .service-image {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 15px;
+}
+
+.product-details, .service-details {
+    flex: 1;
+}
+
+.product-details h3, .service-details h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.price {
+    color: #666;
+    margin: 5px 0;
+}
+
+.quantity, .booking-details {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.product-total, .service-total {
+    font-weight: bold;
+    color: #333;
+    min-width: 120px;
+    text-align: right;
+}
+
+.payment-summary {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.summary-title {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+.summary-details {
+    margin-bottom: 20px;
+}
+
+.summary-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #666;
+}
+
+.summary-divider {
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+.summary-item.total {
+    font-weight: bold;
+    color: #333;
+    font-size: 1.2rem;
+}
+
+.btn-payment, .btn-history {
+    width: 100%;
+    padding: 12px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.btn-history {
+    background-color: darkorange;
+}
+.btn-payment:hover {
+    background-color: #45a049;
+}
+.bbtn-history:hover {
+    background-color: orangered;
+}
+
+.quantity-btn {
+    background: #f1642e;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin: 0 6px;
+    transition: background 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.07);
+    cursor: pointer;
+}
+.quantity-btn:hover, .quantity-btn:focus {
+    background: orange;
+    color: #fff;
+    outline: none;
+    box-shadow: 0 4px 12px rgba(241,100,46,0.15);
+}
+
+.quantity-value {
+    min-width: 28px;
+    display: inline-block;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+@media (max-width: 768px) {
+    .product-item, .service-item {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .product-image, .service-image {
+        margin: 0 0 15px 0;
+    }
+    
+    .product-total, .service-total {
+        margin-top: 10px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .quantity-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 1rem;
+        margin: 0 3px;
+    }
+    .quantity-value {
+        min-width: 22px;
+        font-size: 1rem;
+    }
+} 
+/* Header Styles */
+.navbar-brand {
+    font-size: 45px;
+    margin-bottom: 10px;
+    font-family: 'Carter One', cursive;
+    color: black;
+    padding-top: 30px;
+    font-family: 'Carter One', cursive;
+}
+
+.logo {
+    /* For horizontal centering */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Or using text alignment */
+    text-align: center;
+}
+
+.logo img {
+    height: 80px;
+}

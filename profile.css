@@ -1,0 +1,244 @@
+/* Profile Page Styles */
+body {
+    background: linear-gradient(135deg, #fdf8e2 10%, #f5e6d3 100%);
+}
+
+
+/* Profile Card */
+.profile-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    
+}
+.profile-card h2 {
+    font-family: 'Carter One', cursive;
+    color: #f1642e;
+}
+.profile-card p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Profile Header */
+.profile-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-avatar {
+    font-size: 4rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.profile-name {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #f1642e;
+    margin-bottom: 5px;
+    font-family: 'Carter One', cursive;
+}
+
+.profile-email {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+/* Profile Details */
+.detail-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.detail-item:last-child {
+    border-bottom: none;
+}
+
+.detail-label {
+    flex: 0 0 150px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.detail-value {
+    flex: 1;
+    color: #6c757d;
+}
+
+/* Buttons */
+.btn-edit, .btn-cancel {
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    min-width: 150px;
+}
+
+.btn-edit {
+    background: orange;
+    color: white;
+    border: none;
+}
+
+.btn-cancel {
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+
+.btn-edit:hover {
+    background-color: darkorange;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+    color: white;
+    text-decoration: none;
+}
+
+.btn-cancel:hover {
+    background-color: red;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(44, 62, 80, 0.3);
+    color: white;
+    text-decoration: none;
+}
+
+/* Form Controls */
+.form-control {
+    border: 2px solid #e9ecef;
+    border-radius: 10px;
+    padding: 12px 15px;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: #2c3e50;
+    box-shadow: 0 0 0 3px rgba(44, 62, 80, 0.1);
+    outline: none;
+}
+
+.form-control[readonly] {
+    background-color: #e9ecef;
+    color: #6c757d;
+    cursor: not-allowed;
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Form Labels */
+.form-label {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+/* Alert Styles */
+.alert {
+    border-radius: 15px;
+    border: none;
+    padding: 15px 20px;
+    margin-bottom: 25px;
+}
+
+.alert-success {
+    background: linear-gradient(135deg, #d4edda, #c3e6cb);
+    color: #155724;
+}
+
+.alert-danger {
+    background: linear-gradient(135deg, #f8d7da, #f5c6cb);
+    color: #721c24;
+}
+
+.alert i {
+    margin-right: 8px;
+}
+
+/* Header Styles */
+.navbar-brand {
+    font-size: 45px;
+    margin-bottom: 10px;
+    font-family: 'Carter One', cursive;
+    color: black;
+    padding-top: 30px;
+}
+
+.logo {
+    /* For horizontal centering */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Or using text alignment */
+    text-align: center;
+}
+
+.logo img {
+    height: 80px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    
+    
+    .profile-card {
+        padding: 20px;
+        margin-bottom: 20px;
+    }
+    
+    .profile-name {
+        font-size: 1.8rem;
+    }
+    
+    .detail-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .detail-label {
+        flex: none;
+        margin-bottom: 5px;
+    }
+    
+    .btn-edit, .btn-cancel {
+        width: 100%;
+        text-align: center;
+    }
+    
+    .profile-avatar {
+        font-size: 3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-card {
+        padding: 15px;
+    }
+    
+    .profile-name {
+        font-size: 1.5rem;
+    }
+    
+    .detail-label {
+        font-size: 0.9rem;
+    }
+    
+    .detail-value {
+        font-size: 0.9rem;
+    }
+}
+
+header .container {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center;
+}

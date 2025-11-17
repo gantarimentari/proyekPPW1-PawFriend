@@ -1,0 +1,48 @@
+<!-- Booking Modal -->
+<div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="bookingModalLabel">Book Service</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="bookingForm">
+          <div class="mb-3">
+            <label for="serviceName" class="form-label">Service</label>
+            <input type="text" class="form-control" id="serviceName" readonly>
+          </div>
+          <div class="mb-3">
+            <label for="petName" class="form-label">Pet Name</label>
+            <input type="text" class="form-control" id="petName" required>
+          </div>
+          <div class="mb-3">
+            <label for="petType" class="form-label">Pet Type</label>
+            <select class="form-select" id="petType" required>
+              <option value="">Select pet type</option>
+              <option value="cat">Cat</option>
+              <option value="dog">Dog</option>
+              <option value="rabbit">Rabbit</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label for="bookingDate" class="form-label">Preferred Date</label>
+            <input type="date" class="form-control" id="bookingDate" required>
+          </div>
+          <div class="mb-3">
+            <label for="bookingTime" class="form-label">Preferred Time</label>
+            <input type="time" class="form-control" id="bookingTime" required>
+          </div>
+          <div class="mb-3">
+            <label for="notes" class="form-label">Additional Notes</label>
+            <textarea class="form-control" id="notes" rows="3"></textarea>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" id="submitBooking">Book Now</button>
+      </div>
+    </div>
+  </div>
+</div> 

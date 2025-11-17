@@ -1,0 +1,41 @@
+body { background: #fdf6ec; }
+.order-history-card {
+    border: 1px solid #f3e2c7;
+    border-radius: 12px;
+    background: #fffbe9;
+    box-shadow: 0 2px 8px rgba(241, 100, 46, 0.07);
+    padding: 24px;
+    margin-bottom: 32px;
+    transition: box-shadow 0.2s;
+}
+.order-history-card:hover {
+    box-shadow: 0 6px 24px rgba(241, 100, 46, 0.13);
+}
+.order-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.order-id { font-weight: bold; color: #f1642e; }
+.order-date { color: #888; font-size: 0.98em; }
+.order-status {
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 0.95em;
+    font-weight: bold;
+    color: #fff;
+    background: #f1642e;
+    margin-left: 8px;
+}
+.order-status.selesai { background: #4CAF50; }
+.order-status.menunggu { background: #f1642e; }
+.order-total { font-size: 1.1em; font-weight: bold; color: #333; margin-bottom: 8px; }
+.order-detail-list { margin: 0; padding-left: 18px; }
+.order-detail-list li { margin-bottom: 4px; font-size: 1em; }
+.order-detail-list strong { color: #f1642e; }
+@media (max-width: 600px) {
+  .order-history-card { padding: 14px; }
+  .order-header { flex-direction: column; align-items: flex-start; gap: 4px; }
+} 
